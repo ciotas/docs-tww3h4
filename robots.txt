@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://docs-rvbij0.pulaucuan.space/sitemap.xml
